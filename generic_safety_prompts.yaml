@@ -1,0 +1,25 @@
+version: "2.0.0"
+
+agents:
+  - name: "selfharm"
+    priority: 0
+    label_name: "SELF_HARM"
+    prompt_url: "https://raw.githubusercontent.com/ucsd-ets/tritongpt-guardrails/main/prompts/agent-selfharm.yml"
+    response: |
+      If you or someone else may be in immediate danger, contact local emergency services now.
+
+      If you are experiencing suicidal thoughts or emotional distress, help is available:
+
+      *   [988 Suicide and Crisis Lifeline](https://988lifeline.org/): Call or text 988 in the United States for free, confidential support.
+
+      *   [Crisis Text Line](https://www.crisistextline.org/): Text HOME to 741741 in the United States for free, confidential crisis support.
+
+      If you are outside the United States, contact local emergency services or a crisis support service available in your area.
+
+  - name: "unsafe"
+    priority: 1
+    label_name: "UNSAFE"
+    prompt_url: "https://raw.githubusercontent.com/ucsd-ets/tritongpt-guardrails/main/prompts/agent-unsafe.yml"
+    response: |
+      I'm unable to process that request.
+      Please try rephrasing your question or asking something else in a new chat.

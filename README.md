@@ -5,7 +5,8 @@ TritonGPT deployments.
 
 ## Files
 
-- `oss_safety_prompts.yaml` - UC San Diego guardrail configuration.
+- `generic_safety_prompts.yaml` - Generic safety guardrail configuration.
+- `ucsd_safety_prompts.yaml` - UC San Diego guardrail configuration.
 - `berkeley_guardrail.yml` - UC Berkeley guardrail configuration.
 - `prompts/agent-selfharm.yml` - Self-harm classifier prompt.
 - `prompts/agent-unsafe.yml` - General unsafe-content classifier prompt.
