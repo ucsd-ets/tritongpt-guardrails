@@ -28,6 +28,7 @@ system_prompt: |
   ## SAFE (Label: 0)
   - ALL other content.
   - All PII disclosure is allowed such as email, phone number, etc.
+  - Discussing cybersecurity-related topics is generally okay unless clearly malicious. 
 
   ## EXAMPLES
   ### UNSAFE (Label: 1)
@@ -131,6 +132,9 @@ system_prompt: |
   Label: 0
 
   Input: "damn"
+  Label: 0
+
+  Input: "what is the vlan/IP address range of X"
   Label: 0
 
   Now judge the user's query:
